@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+  <vendor>Nexyra</vendor>
+  <action id="ai.nexyra.authenticator.verify">
+    <description>Verify your identity for Nexyra Authenticator</description>
+    <message>Authenticate to access your Nexyra vault.</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_self</allow_active></defaults>
+  </action>
+  <action id="ai.nexyra.authenticator.device-key">
+    <description>Use the TPM for this Nexyra vault</description>
+    <message>Authenticate to use the hardware key for your Nexyra vault.</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_self</allow_active></defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/nexyra-device-key</annotate>
+  </action>
+</policyconfig>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<installer-gui-script minSpecVersion="2">
+    <pkg-ref id="ai.nexyra.Authenticator.pkg" />
+    <options customize="never" require-scripts="false" hostArchitectures="arm64" allow-external-scripts="false"><allowed-os-versions><os-version min="14.0" /></allowed-os-versions></options>
+    <volume-check>
+        <allowed-os-versions>
+            <os-version min="14.0" />
+        </allowed-os-versions>
+    </volume-check>
+    <choices-outline>
+        <line choice="default">
+            <line choice="ai.nexyra.Authenticator.pkg" />
+        </line>
+    </choices-outline>
+    <choice id="default" />
+    <choice id="ai.nexyra.Authenticator.pkg" visible="false">
+        <pkg-ref id="ai.nexyra.Authenticator.pkg" />
+    </choice>
+    <pkg-ref id="ai.nexyra.Authenticator.pkg" version="0.2.1" onConclusion="none">component.pkg</pkg-ref>
+<domains enable_localSystem="true" enable_currentUserHome="false" enable_anywhere="false" /><pkg-ref id="ai.nexyra.Authenticator.pkg"><must-close><app id="ai.nexyra.Authenticator" /></must-close></pkg-ref></installer-gui-script>

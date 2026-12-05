@@ -1,0 +1,546 @@
+Contents/MacOS/nexyra-authenticator: arm64; min macOS 14.0
+  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/LocalAuthentication.framework/Versions/A/LocalAuthentication
+  /System/Library/Frameworks/Security.framework/Versions/A/Security
+  /System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia
+  /System/Library/Frameworks/AVFoundation.framework/Versions/A/AVFoundation
+  /System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  /usr/lib/libSystem.B.dylib
+  /System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore
+  /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /usr/lib/libobjc.A.dylib
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+  /System/Library/Frameworks/Carbon.framework/Versions/A/Carbon
+  /usr/lib/libiconv.2.dylib
+  /System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync
+  /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+Contents/Helpers/KeePassXC.app/Contents/MacOS/keepassxc-cli: arm64; min macOS 12.0
+  @loader_path/../Frameworks/libQt6Svg.6.11.2.dylib
+  @loader_path/../Frameworks/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../Frameworks/libqrencode.4.1.1.dylib
+  @loader_path/../Frameworks/libQt6Concurrent.6.11.2.dylib
+  @loader_path/../Frameworks/libbotan-3.13.13.0.dylib
+  /System/Library/Frameworks/PCSC.framework/Versions/A/PCSC
+  @loader_path/../Frameworks/libz.1.3.2.dylib
+  @loader_path/../Frameworks/libminizip.1.0.0.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+  @loader_path/../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  @loader_path/../Frameworks/libreadline.8.3.dylib
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+Contents/Helpers/KeePassXC.app/Contents/MacOS/keepassxc-proxy: arm64; min macOS 12.0
+  @loader_path/../Frameworks/libQt6Network.6.11.2.dylib
+  @loader_path/../Frameworks/libbotan-3.13.13.0.dylib
+  @loader_path/../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/MacOS/KeePassXC: arm64; min macOS 12.0
+  @loader_path/../Frameworks/libqrencode.4.1.1.dylib
+  /System/Library/Frameworks/PCSC.framework/Versions/A/PCSC
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+  @loader_path/../Frameworks/libQt6SvgWidgets.6.11.2.dylib
+  @loader_path/../Frameworks/libQt6Svg.6.11.2.dylib
+  /System/Library/Frameworks/Carbon.framework/Versions/A/Carbon
+  /System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit
+  @loader_path/../Frameworks/libQt6Concurrent.6.11.2.dylib
+  @loader_path/../Frameworks/libz.1.3.2.dylib
+  @loader_path/../Frameworks/libminizip.1.0.0.dylib
+  @loader_path/../Frameworks/libQt6Network.6.11.2.dylib
+  @loader_path/../Frameworks/libQt6Widgets.6.11.2.dylib
+  @loader_path/../Frameworks/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  @loader_path/../Frameworks/libbotan-3.13.13.0.dylib
+  /System/Library/Frameworks/Security.framework/Versions/A/Security
+  /System/Library/Frameworks/LocalAuthentication.framework/Versions/A/LocalAuthentication
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+  /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+  /usr/lib/libobjc.A.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libQt6Svg.6.11.2.dylib: arm64; min macOS 11.0
+  @rpath/libQt6Svg.6.11.2.dylib
+  @rpath/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @rpath/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libz.1.dylib
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libQt6DBus.6.11.2.dylib: arm64; min macOS 11.0
+  @rpath/libQt6DBus.6.11.2.dylib
+  @rpath/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/liblzma.5.8.4.dylib: arm64; min macOS 11.0
+  @rpath/liblzma.5.8.4.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libwebp.7.2.0.dylib: arm64; min macOS 11.0
+  @rpath/libwebp.7.2.0.dylib
+  @rpath/libsharpyuv.0.1.2.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libQt6Widgets.6.11.2.dylib: arm64; min macOS 11.0
+  @rpath/libQt6Widgets.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /usr/lib/libz.1.dylib
+  @rpath/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @rpath/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+  /usr/lib/libobjc.A.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libminizip.1.0.0.dylib: arm64; min macOS 11.0
+  @rpath/libminizip.1.0.0.dylib
+  @rpath/libz.1.3.2.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libtiff.6.3.0.dylib: arm64; min macOS 11.0
+  @rpath/libtiff.6.3.0.dylib
+  @rpath/libz.1.3.2.dylib
+  @rpath/libjpeg.62.4.0.dylib
+  @rpath/liblzma.5.8.4.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libicui18n.78.3.dylib: arm64; min macOS 11.0
+  @rpath/libicui18n.78.3.dylib
+  @rpath/libicuuc.78.3.dylib
+  @rpath/libicudata.78.3.dylib
+  /usr/lib/libSystem.B.dylib
+  /usr/lib/libc++.1.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libssl.3.dylib: arm64; min macOS 11.0
+  @rpath/libssl.3.dylib
+  @rpath/libcrypto.3.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libreadline.8.3.dylib: arm64; min macOS 11.0
+  @rpath/libreadline.8.3.dylib
+  /usr/lib/libncurses.5.4.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libjpeg.62.4.0.dylib: arm64; min macOS 11.0
+  @rpath/libjpeg.62.4.0.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libbrotlidec.1.2.1.dylib: arm64; min macOS 11.0
+  @rpath/libbrotlidec.1.2.1.dylib
+  /usr/lib/libSystem.B.dylib
+  @rpath/libbrotlicommon.1.2.1.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libcrypto.3.dylib: arm64; min macOS 11.0
+  @rpath/libcrypto.3.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libpng16.16.59.0.dylib: arm64; min macOS 11.0
+  @rpath/libpng16.16.59.0.dylib
+  @rpath/libz.1.3.2.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libfreetype.6.20.6.dylib: arm64; min macOS 11.0
+  @rpath/libfreetype.6.20.6.dylib
+  @rpath/libbz2.1.0.8.dylib
+  @rpath/libpng16.16.59.0.dylib
+  @rpath/libbrotlidec.1.2.1.dylib
+  @rpath/libbrotlicommon.1.2.1.dylib
+  @rpath/libz.1.3.2.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libbrotlicommon.1.2.1.dylib: arm64; min macOS 11.0
+  @rpath/libbrotlicommon.1.2.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libQt6Gui.6.11.2.dylib: arm64; min macOS 11.0
+  @rpath/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/Carbon.framework/Versions/A/Carbon
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+  /System/Library/Frameworks/CoreText.framework/Versions/A/CoreText
+  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+  /System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @rpath/libQt6DBus.6.11.2.dylib
+  @rpath/libpng16.16.59.0.dylib
+  @rpath/libz.1.3.2.dylib
+  @rpath/libharfbuzz.0.dylib
+  /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+  @rpath/libmd4c.0.6.0.dylib
+  @rpath/libfreetype.6.20.6.dylib
+  /usr/lib/libz.1.dylib
+  @rpath/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+  /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+  /usr/lib/libobjc.A.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libharfbuzz.0.dylib: arm64; min macOS 11.0
+  @rpath/libharfbuzz.0.dylib
+  /usr/lib/libSystem.B.dylib
+  @rpath/libfreetype.6.20.6.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libbz2.1.0.8.dylib: arm64; min macOS 11.0
+  @rpath/libbz2.1.0.8.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libwebpdemux.2.0.17.dylib: arm64; min macOS 11.0
+  @rpath/libwebpdemux.2.0.17.dylib
+  @rpath/libwebp.7.2.0.dylib
+  @rpath/libsharpyuv.0.1.2.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libjasper.7.0.0.dylib: arm64; min macOS 11.0
+  @rpath/libjasper.7.0.0.dylib
+  @rpath/libjpeg.62.4.0.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libQt6Network.6.11.2.dylib: arm64; min macOS 11.0
+  @rpath/libQt6Network.6.11.2.dylib
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /System/Library/Frameworks/Security.framework/Versions/A/Security
+  /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+  /System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration
+  /System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork
+  /System/Library/Frameworks/Network.framework/Versions/A/Network
+  @rpath/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  @rpath/libbrotlidec.1.2.1.dylib
+  @rpath/libbrotlicommon.1.2.1.dylib
+  /usr/lib/libSystem.B.dylib
+  @rpath/libzstd.1.5.7.dylib
+  /usr/lib/libz.1.dylib
+  /usr/lib/libresolv.9.dylib
+  @rpath/libssl.3.dylib
+  @rpath/libcrypto.3.dylib
+  /usr/lib/libc++.1.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libbotan-3.13.13.0.dylib: arm64; min macOS 11.0
+  @rpath/libbotan-3.13.13.0.dylib
+  /usr/lib/libSystem.B.dylib
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /System/Library/Frameworks/Security.framework/Versions/A/Security
+  /usr/lib/libc++.1.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libdouble-conversion.3.4.0.dylib: arm64; min macOS 11.0
+  @rpath/libdouble-conversion.3.4.0.dylib
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libz.1.3.2.dylib: arm64; min macOS 11.0
+  @rpath/libz.1.3.2.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libQt6Core.6.11.2.dylib: arm64; min macOS 11.0
+  @rpath/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+  /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+  /System/Library/Frameworks/Security.framework/Versions/A/Security
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  @rpath/libicui18n.78.3.dylib
+  @rpath/libicuuc.78.3.dylib
+  @rpath/libicudata.78.3.dylib
+  /usr/lib/libz.1.dylib
+  @rpath/libdouble-conversion.3.4.0.dylib
+  @rpath/libb2.1.dylib
+  @rpath/libpcre2-16.0.16.1.dylib
+  @rpath/libzstd.1.5.7.dylib
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+  /usr/lib/libobjc.A.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libqrencode.4.1.1.dylib: arm64; min macOS 11.0
+  @rpath/libqrencode.4.1.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libQt6Concurrent.6.11.2.dylib: arm64; min macOS 11.0
+  @rpath/libQt6Concurrent.6.11.2.dylib
+  @rpath/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libicudata.78.3.dylib: arm64; min macOS 11.0
+  @rpath/libicudata.78.3.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libQt6SvgWidgets.6.11.2.dylib: arm64; min macOS 11.0
+  @rpath/libQt6SvgWidgets.6.11.2.dylib
+  @rpath/libQt6Svg.6.11.2.dylib
+  @rpath/libQt6Widgets.6.11.2.dylib
+  @rpath/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @rpath/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libwebpmux.3.1.2.dylib: arm64; min macOS 11.0
+  @rpath/libwebpmux.3.1.2.dylib
+  @rpath/libwebp.7.2.0.dylib
+  @rpath/libsharpyuv.0.1.2.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libb2.1.dylib: arm64; min macOS 11.0
+  @rpath/libb2.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libmd4c.0.6.0.dylib: arm64; min macOS 11.0
+  @rpath/libmd4c.0.6.0.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libzstd.1.5.7.dylib: arm64; min macOS 11.0
+  @rpath/libzstd.1.5.7.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libpcre2-16.0.16.1.dylib: arm64; min macOS 11.0
+  @rpath/libpcre2-16.0.16.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libicuuc.78.3.dylib: arm64; min macOS 11.0
+  @rpath/libicuuc.78.3.dylib
+  @rpath/libicudata.78.3.dylib
+  /usr/lib/libSystem.B.dylib
+  /usr/lib/libc++.1.dylib
+Contents/Helpers/KeePassXC.app/Contents/Frameworks/libsharpyuv.0.1.2.dylib: arm64; min macOS 11.0
+  @rpath/libsharpyuv.0.1.2.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/platforms/libqcocoa.dylib: arm64; min macOS 11.0
+  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/Carbon.framework/Versions/A/Carbon
+  /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices
+  /System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  /System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  @loader_path/../../Frameworks/libQt6Gui.6.dylib
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  @loader_path/../../Frameworks/libQt6Core.6.dylib
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+  /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices
+  /System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+  /System/Library/Frameworks/CoreText.framework/Versions/A/CoreText
+  /usr/lib/libobjc.A.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/styles/libqmacstyle.dylib: arm64; min macOS 11.0
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  @loader_path/../../Frameworks/libQt6Widgets.6.dylib
+  @loader_path/../../Frameworks/libQt6Gui.6.dylib
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+  /System/Library/Frameworks/CoreText.framework/Versions/A/CoreText
+  /System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+  /usr/lib/libobjc.A.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/tls/libqopensslbackend.dylib: arm64; min macOS 11.0
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /System/Library/Frameworks/Security.framework/Versions/A/Security
+  @loader_path/../../Frameworks/libQt6Network.6.dylib
+  @loader_path/../../Frameworks/libQt6Core.6.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  @loader_path/../../Frameworks/libssl.3.dylib
+  @loader_path/../../Frameworks/libcrypto.3.dylib
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/tls/libqcertonlybackend.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Network.6.dylib
+  @loader_path/../../Frameworks/libQt6Core.6.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/iconengines/libqsvgicon.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Svg.6.dylib
+  @loader_path/../../Frameworks/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/imageformats/libqgif.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Gui.6.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/imageformats/libqwbmp.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/imageformats/libqwebp.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  @loader_path/../../Frameworks/libwebpdemux.2.0.17.dylib
+  @loader_path/../../Frameworks/libwebpmux.3.1.2.dylib
+  @loader_path/../../Frameworks/libwebp.7.2.0.dylib
+  @loader_path/../../Frameworks/libsharpyuv.0.1.2.dylib
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/imageformats/libqico.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Gui.6.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/imageformats/libqmacheif.dylib: arm64; min macOS 11.0
+  /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+  /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  @loader_path/../../Frameworks/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/imageformats/libqjpeg.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Gui.6.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  @loader_path/../../Frameworks/libjpeg.62.4.0.dylib
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/imageformats/libqtiff.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Gui.6.11.2.dylib
+  @loader_path/../../Frameworks/libtiff.6.3.0.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/imageformats/libqjp2.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Gui.6.11.2.dylib
+  @loader_path/../../Frameworks/libjasper.7.0.0.dylib
+  @loader_path/../../Frameworks/libjpeg.62.4.0.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/imageformats/libqicns.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/imageformats/libqtga.dylib: arm64; min macOS 11.0
+  @loader_path/../../Frameworks/libQt6Gui.6.11.2.dylib
+  /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit
+  /System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL
+  /System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO
+  /System/Library/Frameworks/Metal.framework/Versions/A/Metal
+  @loader_path/../../Frameworks/libQt6Core.6.11.2.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Contents/Helpers/KeePassXC.app/Contents/PlugIns/networkinformation/libqapplenetworkinformation.dylib: arm64; min macOS 11.0
+  /System/Library/Frameworks/Network.framework/Versions/A/Network
+  @loader_path/../../Frameworks/libQt6Network.6.dylib
+  @loader_path/../../Frameworks/libQt6Core.6.dylib
+  /System/Library/Frameworks/IOKit.framework/Versions/A/IOKit
+  /System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration
+  /System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers
+  /usr/lib/libc++.1.dylib
+  /usr/lib/libSystem.B.dylib
+Validated 57 Mach-O files.

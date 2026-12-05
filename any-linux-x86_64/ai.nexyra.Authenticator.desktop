@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Nexyra Authenticator
+Comment=Fully private MFA you control on your desktop
+Exec=nexyra-authenticator
+Icon=ai.nexyra.Authenticator
+Terminal=false
+Categories=Utility;Security;
+StartupWMClass=ai.nexyra.Authenticator
