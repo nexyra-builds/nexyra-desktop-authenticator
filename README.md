@@ -12,9 +12,9 @@ Some services offer several ways to sign in. Choose the option for a **rotating 
 
 | Your computer | How to install |
 | --- | --- |
-| Windows | Open `Nexyra-Authenticator-Setup-x64.exe`, follow the installer, then open **Nexyra Authenticator** from Start. |
-| macOS | Open the Nexyra `.pkg` for your Mac (Apple Silicon or Intel), follow the installer, then open the app from Applications. |
-| Linux | On Debian or Ubuntu, open the `.deb` with your software installer. On other distributions, extract the Linux archive and run `install-linux.sh`. Open Nexyra from Applications. |
+| Windows | Open `Nexyra-Authenticator-Setup-x64.exe`, follow the installer, then open **Nexyra Authenticator** from Start. Supports TPM 2.0 for hardware encryption if avail. |
+| macOS | Open the Nexyra `.pkg` for your Mac (Apple Silicon or Intel), follow the installer, then open the app from Applications. Supports Enclave encryption if avail.|
+| Linux | On Debian or Ubuntu, open the `.deb` with your software installer. On other distributions, extract the Linux archive and run `install-linux.sh`. Open Nexyra from Applications. Supports TPM 2.0 for hardware encryption if avail. |
 
 On first launch, choose and confirm an **eight-digit PIN**, then select **Create vault**. This PIN stays on your computer. Each website asks for its own rotating code.
 
